@@ -26,14 +26,5 @@
             "   clink uninstallscripts \"$luapath\"",
             "}"
         ]
-    },
-    "checkver": {
-        "url": "https://api.github.com/repos/shunsambongi/clink-zoxide/commits?per_page=1",
-        "jsonpath": "$[0].commit.author.date",
-        "regex": "(\\d{4})-(\\d{2})-(\\d{2}).*",
-        "replace": "$1$2$3"
-    },
-    "autoupdate": {
-        "url": "https://github.com/shunsambongi/clink-zoxide/archive/master.zip"
     }
 }
