@@ -7,7 +7,7 @@
         "clink": "main/clink"
     },
     "url": "https://github.com/chrisant996/clink-gizmos/archive/main.zip",
-    "hash": "58bf15f799e710765ec7663ef2e0cc2202c2acf33a0f8970dfef38fb0415fdaf",
+    "hash": "893181bed5a9ca2d444362bf34c9166974ab2bc33b9ca1e0b5d044d7eb405ab9",
     "extract_dir": "clink-gizmos-main",
     "pre_install": "Remove-Item -Path \"$dir\\*\" -Exclude 'modules', '*.lua', 'LICENSE', 'README.md' -Recurse -Force",
     "installer": {
